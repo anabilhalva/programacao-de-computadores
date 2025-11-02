@@ -1,0 +1,4 @@
+100;Ana Beatriz;9.1
+101;Bruno Alves;6.5
+103;Fernanda Lima;9.5
+105;Daniela Costa;7.8
